@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server implementing the Random Tree Model (RTM) for hierarchical narrative memory in AI systems.
 
+<a href="https://glama.ai/mcp/servers/@angrysky56/narrative-graph-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@angrysky56/narrative-graph-mcp/badge" alt="Narrative Graph MCP server" />
+</a>
+
 ## Overview
 
 The Narrative Graph MCP provides a scientifically-grounded implementation of the Random Tree Model, a cognitive architecture for organizing and recalling narrative information. Based on research in statistical physics and cognitive science, it models how humans encode, compress, and recall meaningful information across different levels of abstraction.
